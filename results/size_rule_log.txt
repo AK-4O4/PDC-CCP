@@ -1,0 +1,6 @@
+N=800000  serial processing time = 0.249 s
+N=1800000  serial processing time = 0.595 s
+N=2800000  serial processing time = 0.975 s
+N=3800000  serial processing time = 1.461 s
+N=4800000  serial processing time = 2.055 s
+FINAL N = 4800000

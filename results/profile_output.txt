@@ -1,0 +1,18 @@
+Sat Dec 19 18:48:17 2026    serial.prof
+
+         3840053 function calls in 2.900 seconds
+
+   Ordered by: cumulative time
+   List reduced from 14 to 8 due to restriction <8>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    2.900    2.900 {built-in method builtins.exec}
+        1    0.050    0.050    2.900    2.900 <string>:1(<module>)
+        1    0.000    0.000    2.849    2.849 /home/shehr/pdc/serial.py:33(process_serial)
+        1    1.692    1.692    1.692    1.692 /home/shehr/pdc/serial.py:7(phase_records)
+        1    0.012    0.012    0.727    0.727 /home/shehr/pdc/serial.py:29(phase_rank)
+       20    0.453    0.023    0.715    0.036 /home/shehr/pdc/common.py:52(rank_class)
+        1    0.248    0.248    0.431    0.431 /home/shehr/pdc/serial.py:20(phase_gpa)
+  2880000    0.221    0.000    0.221    0.000 {method 'append' of 'list' objects}
+
+

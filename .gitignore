@@ -1,0 +1,5 @@
+input.csv
+out_*/
+small*.csv
+__pycache__/
+*.prof

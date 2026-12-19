@@ -1,0 +1,8 @@
+N=4800000 workers=1 processing time: 3.143 s
+peak memory: sum of RSS of all processes = 236 MB, sum of PSS (shared pages counted once) = 167 MB
+N=4800000 workers=2 processing time: 1.880 s
+peak memory: sum of RSS of all processes = 321 MB, sum of PSS (shared pages counted once) = 185 MB
+N=4800000 workers=4 processing time: 1.150 s
+peak memory: sum of RSS of all processes = 493 MB, sum of PSS (shared pages counted once) = 219 MB
+N=4800000 workers=8 processing time: 0.908 s
+peak memory: sum of RSS of all processes = 845 MB, sum of PSS (shared pages counted once) = 293 MB

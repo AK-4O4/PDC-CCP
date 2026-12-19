@@ -1,0 +1,1 @@
+shared counters + lock: 0.935 s | separate counters + merge: 0.014 s | ratio 65.8x
