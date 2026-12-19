@@ -1,0 +1,39 @@
+{
+ "1": {
+  "median_s": 2.5865970499980904,
+  "speedup": 0.8659638972375576,
+  "efficiency": 0.8659638972375576,
+  "karp_flatt": null
+ },
+ "2": {
+  "median_s": 2.06258879500092,
+  "speedup": 1.0859652042270096,
+  "efficiency": 0.5429826021135048,
+  "karp_flatt": 0.8416796341311881
+ },
+ "4": {
+  "median_s": 1.3823324519980815,
+  "speedup": 1.6203769641390322,
+  "efficiency": 0.40509424103475805,
+  "karp_flatt": 0.48952046108714214
+ },
+ "8": {
+  "median_s": 1.0013956099974166,
+  "speedup": 2.2367779922715005,
+  "efficiency": 0.27959724903393757,
+  "karp_flatt": 0.3680818715671473
+ }
+}
+all 5 runs (s): serial [2.201, 2.277, 2.187, 2.24, 2.308]
+  p=1 [2.475, 2.634, 2.558, 2.594, 2.587]
+  p=2 [2.086, 2.063, 2.098, 1.942, 1.968]
+  p=4 [1.349, 1.54, 1.784, 1.321, 1.382]
+  p=8 [1.001, 0.972, 1.039, 1.001, 1.038]
+median time of each part (s):
+  p=1 {'setup': 0.009, 'phase1': 1.699, 'phase2': 0.418, 'phase3': 0.464, 'total': 2.587}
+  p=2 {'setup': 0.027, 'phase1': 1.247, 'phase2': 0.448, 'phase3': 0.299, 'total': 2.063}
+  p=4 {'setup': 0.057, 'phase1': 0.813, 'phase2': 0.366, 'phase3': 0.219, 'total': 1.382}
+  p=8 {'setup': 0.107, 'phase1': 0.439, 'phase2': 0.326, 'phase3': 0.139, 'total': 1.001}
+overhead = T(1) - serial = 0.347 s; model T(p) = serial/p + overhead: {1: 2.587, 2: 1.467, 4: 0.907, 8: 0.627}
+{1: 'identical (diff printed nothing)', 2: 'identical (diff printed nothing)', 4: 'identical (diff printed nothing)', 8: 'identical (diff printed nothing)'}
+serial median 2.239899661999516 {'records': 1.5902458729979116, 'gpa': 0.15465019900148036, 'rank': 0.4563978419973864, 'total': 2.2012939139967784}

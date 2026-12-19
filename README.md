@@ -71,13 +71,16 @@ Creating the processes and sending data to them is inside the timer.
 - Data is kept in typed arrays and shared with the workers by fork; results go back through shared memory.
 
 ## My results (N = 4,800,000; AMD Ryzen 7 7730U, 8 cores / 16 threads; Ubuntu on WSL) - see results/
+Main benchmark (bench_fresh.py: new process for every run, median of 5):
+
 | Workers | Median time (s) | Speedup | Efficiency |
 |---|---|---|---|
-| Serial | 2.240 | 1.00 | 1.00 |
-| 1 | 2.587 | 0.87 | 0.87 |
-| 2 | 2.063 | 1.09 | 0.54 |
-| 4 | 1.382 | 1.62 | 0.41 |
-| 8 | 1.001 | 2.24 | 0.28 |
+| Serial | 2.375 | 1.00 | 1.00 |
+| 1 | 2.545 | 0.93 | 0.93 |
+| 2 | 1.642 | 1.45 | 0.72 |
+| 4 | 1.111 | 2.14 | 0.53 |
+| 8 | 0.850 | 2.79 | 0.35 |
+| 16 | 0.934 | 2.54 | 0.16 |
 
-All output files identical to the serial files (diff) for 1, 2, 4 and 8 workers.
-Peak memory: 845 MB (sum of RSS, 8 workers), 293 MB (PSS). The target S(4) >= 2.0 was not reached; the explanation is in the D3 report.
+Target S(4) >= 2.0 reached (2.14). All output files identical to the serial files (diff) for 1, 2, 4, 8 and 16 workers.
+Peak memory: 845 MB (sum of RSS, 8 workers), 293 MB (PSS). results/in_process_bench/ holds the first benchmark (bench.py, all runs in one process), which gave a lower speedup (S(4) = 1.62).
